@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fab fa-facebook logo"></i>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+        <div class="nav-middle">
+            <i class="fas fa-home active"></i>
+            <i class="fas fa-video"></i>
+            <i class="fas fa-store"></i>
+            <i class="fas fa-users"></i>
+        </div>
+        <div class="nav-right">
+            <div class="user-icon">JD</div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar-left">
+            <div class="menu-item"><strong>John Doe</strong></div>
+            <div class="menu-item"><i class="fas fa-user-friends"></i> Friends</div>
+            <div class="menu-item"><i class="fas fa-history"></i> Memories</div>
+            <div class="menu-item"><i class="fas fa-bookmark"></i> Saved</div>
+            <div class="menu-item"><i class="fas fa-flag"></i> Pages</div>
+        </aside>
+
+        <main class="feed">
+            <div class="post-card">
+                <div class="post-header">
+                    <div class="avatar">JD</div>
+                    <div class="post-info">
+                        <h4>John Doe</h4>
+                        <span>12 mins ago · <i class="fas fa-globe-americas"></i></span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    Building a Facebook clone today! What do you guys think of the progress so far? 🚀
+                </div>
+                <div class="post-stats">
+                    <span id="like-count"><i class="fas fa-thumbs-up"></i> 12</span>
+                    <span>4 comments</span>
+                </div>
+                <div class="post-actions">
+                    <button id="like-btn" onclick="toggleLike()">
+                        <i class="far fa-thumbs-up"></i> Like
+                    </button>
+                    <button><i class="far fa-comment"></i> Comment</button>
+                    <button><i class="far fa-share-square"></i> Share</button>
+                    <main class="feed">
+    
+    <div class="post-card create-post">
+        <div class="post-header">
+            <div class="avatar">JD</div>
+            <input type="text" placeholder="What's on your mind, John?" class="create-input">
+        </div>
+        <div class="post-actions border-top">
+            <button><i class="fas fa-video" style="color: #f3425f;"></i> Live Video</button>
+            <button><i class="fas fa-images" style="color: #45bd62;"></i> Photo/video</button>
+            <button><i class="fas fa-smile" style="color: #f7b928;"></i> Feeling/activity</button>
+        </div>
+    </div>
+
+    <div class="post-card">
+        <div class="post-header">
+            <div class="avatar">JD</div>
+            <div class="post-info">
+                <h4>John Doe</h4>
+                <span>12 mins ago · <i class="fas fa-globe-americas"></i></span>
+            </div>
+        </div>
+        <div class="post-content">
+            Building a Facebook clone today! What do you guys think of the progress so far? 🚀
+        </div>
+        <div class="post-stats">
+            <span id="like-count"><i class="fas fa-thumbs-up"></i> 12</span>
+            <span>4 comments</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn" onclick="toggleLike(this)"><i class="far fa-thumbs-up"></i> Like</button>
+            <button><i class="far fa-comment"></i> Comment</button>
+            <button><i class="far fa-share-square"></i> Share</button>
+        </div>
+    </div>
+
+    <div class="post-card">
+        <div class="post-header">
+            <div class="avatar" style="background: #e4e6eb; color: #1c1e21;">JS</div>
+            <div class="post-info">
+                <h4>Jane Smith</h4>
+                <span>2 hours ago · <i class="fas fa-user-friends"></i></span>
+            </div>
+        </div>
+        <div class="post-content">
+            Look at this beautiful view from my hike today! 🌲⛰️
+        </div>
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Hike" class="post-img">
+        <div class="post-stats">
+            <span><i class="fas fa-heart" style="color: #fb3958;"></i> 84</span>
+            <span>12 comments</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn" onclick="toggleLike(this)"><i class="far fa-thumbs-up"></i> Like</button>
+            <button><i class="far fa-comment"></i> Comment</button>
+            <button><i class="far fa-share-square"></i> Share</button>
+        </div>
+    </div>
+
+    <div class="post-card">
+        <div class="post-header">
+            <div class="avatar" style="background: #42b72a;">MR</div>
+            <div class="post-info">
+                <h4>Mike Ross</h4>
+                <span>5 hours ago · <i class="fas fa-globe-americas"></i></span>
+            </div>
+        </div>
+        <div class="post-content" style="font-size: 22px; text-align: center; padding: 40px 10px; background: linear-gradient(45deg, #1877f2, #00cdac); color: white; border-radius: 8px;">
+            Who else is excited for the weekend?! ✨
+        </div>
+        <div class="post-stats">
+            <span><i class="fas fa-thumbs-up"></i> 5</span>
+            <span>0 comments</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn" onclick="toggleLike(this)"><i class="far fa-thumbs-up"></i> Like</button>
+            <button><i class="far fa-comment"></i> Comment</button>
+            <button><i class="far fa-share-square"></i> Share</button>
+        </div>
+    </div>
+
+</main>
